@@ -1,6 +1,6 @@
 # CrowdWise — AI Crowd Prediction for Tourist Places
 
-A hackathon-grade web app that predicts crowd levels at tourist destinations using AI (DeepSeek), weather, and patterns. Built with Next.js 14, TypeScript, Tailwind, Mapbox, and Recharts.
+A web app that predicts crowd levels at tourist destinations using AI (DeepSeek), weather, and patterns. Built with Next.js 14, TypeScript, Tailwind, Mapbox, and Recharts.
 
 ## Features
 
